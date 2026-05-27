@@ -1,0 +1,6 @@
+{
+  "name": "CBSE Physics",
+  "description": "Comprehensive CBSE Physics Exam Revision containing extensive chapter videos, transcripts, interactive summaries, quizzes, and mind maps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
